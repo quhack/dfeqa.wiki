@@ -25,9 +25,9 @@ Open a new quarto file (.qmd) and you can start using dfeqa.
 import pandas as pd
 from dfeqa import year_group
 
-df = pd.DataFrame(['20000831','20000901'],columns = ['dob'])
+df = pd.DataFrame(['31082000','01092000'],columns = ['dob'])
 check_flags = pd.DataFrame()
-check_flags['year_group'] = df['dob'].apply(year_group, year= '2024')
+check_flags['year_group'] = df['dob'].apply(year_group, year= 2010).eq('y5')
 ```
 
 You can either render that file at the shell prompt, from within your IDE, or just run the cell in your IDE to see the output.
