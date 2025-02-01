@@ -1,4 +1,4 @@
-Welcome to the dfeqa wiki!
+# Recommended `dfeqa` workflow
 
 Let's assume you have Python installed. Start by creating a folder for your project. Open a terminal window. I usually use VS Code, open a new folder and open a bash window within Code. But you could just open a git bash terminal window - whatever suits your workflow.
 
